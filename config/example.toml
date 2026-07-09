@@ -1,0 +1,26 @@
+[server]
+port = 587
+host = "0.0.0.0"
+require_auth = true
+
+# Token server configuration for retrieving access tokens
+[token_server]
+url = "https://your-token-server.com/token"
+method = "POST"
+client_id = "your-client-id"
+client_secret = "your-client-secret"
+
+# Client credentials that will authenticate to this SMTP server
+[clients]
+[clients.user1]
+username = "client1"
+password = "password1"  # Should be hashed in production
+relay_to = "user1@example.com"
+
+[clients.user2]
+username = "client2"
+password = "password2"
+relay_to = "user2@example.com"
+
+[logging]
+level = "info"

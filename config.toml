@@ -1,0 +1,29 @@
+[server]
+# host = "127.0.0.1"
+host = "0.0.0.0"
+port = 2525
+require_auth = true
+
+[token_server]
+url = "https://api.mrsdigi.com/digiCloud/v4.php/dc/google/auth"
+method = "POST"
+client_id = "8295677b-dbe0-533b-8d6d-85b136b952d9"
+client_secret = "F47LXKJC8GVNP3YR"
+
+[clients.testclient]
+username = "testuser"
+password = "testpassword"
+relay_to = "inbox@mrsdigi.com"
+
+[clients.user1]
+username = "user"
+password = "password"
+relay_to = "inbox@mrsdigi.com"
+
+[clients.user2]
+username = "matthew@mrsdigi.com"
+password = "password"
+relay_to = "inbox@mrsdigi.com"
+
+[logging]
+level = "trace"

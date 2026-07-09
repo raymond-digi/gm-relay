@@ -1,0 +1,32 @@
+[package]
+name = "gm-relay"
+version = "0.1.0"
+edition = "2021"
+default-run = "gm-relay"
+
+[dependencies]
+mailparse = "0.14"  # For email parsing
+oauth2 = "4.4"  # For OAuth2 handling
+reqwest = { version = "0.11", features = ["json"] }   # For token retrieval and Gmail API calls
+tokio = { version = "1.0", features = ["full", "rt-multi-thread"] }  # Async runtime
+serde = { version = "1.0", features = ["derive"] }  # Configuration serialization
+serde_json = "1.0"  # JSON handling
+config = "0.13"  # Configuration management
+anyhow = "1.0"  # Error handling
+log = "0.4"  # Logging
+env_logger = "0.10"  # Logger implementation
+bcrypt = "0.15"   # For password hashing
+thiserror = "1.0"   # For error handling
+base64 = "0.21"   # For base64 decoding in authentication
+chrono = "0.4"   # For timestamp parsing and log files
+uuid = { version = "1.7.0", features = ["v4"] } # For generating MIME boundaries
+tracing = "0.1"
+tracing-appender = "0.2"
+tracing-subscriber = "0.3"
+simple_logger = "4.3.0"   # Simplified logging
+
+[dev-dependencies]
+mockito = "1.7"  # For mocking HTTP requests in tests
+tokio-test = "0.4"  # For async test utilities
+chrono = "0.4"   # For parsing expiry timestamps
+base64 = "0.21"   # For base64 encoding in tests
